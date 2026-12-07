@@ -19,7 +19,7 @@ import (
 )
 
 // Max uncompressed XML file supported
-const DefaultMaxXmlSize = int64(1024 * 1024 * 1024 * 3 / 2) // 1.5 GB
+const DefaultMaxXmlSize = int64(1024 * 1024 * 1024 * 9 / 4) // 2.25 GiB
 
 // Package metadata of a given package
 type Package struct {
